@@ -3,7 +3,7 @@ I have just committed the first [executable binaries](https://github.com/roaming
 
 ## Running EAT - Frameworks
 To run 'EAT - Frameworks', do the following:
- 1. Download the [binary](https://github.com/roaminggamer/EAT-Frameworks/tree/master/latest%20binaries) for your system.
+ 1. Download the [binary](https://github.com/roaminggamer/EAT-Frameworks/tree/master/latest) for your system.
  2. Install it on your desktop.
  3. Double-click the executable icon. (_May trigger a virus scan the first time_.)
  4. Allow the app to prepare content.
