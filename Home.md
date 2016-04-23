@@ -1,5 +1,5 @@
 ## Getting EAT - Frameworks
-I have just committed the first [executable binaries](https://github.com/roaminggamer/EAT-Frameworks/tree/master/latest%20binaries) for Win32 and OS X.  
+I have just committed the first [executable binaries](https://github.com/roaminggamer/EAT-Frameworks/tree/master/latest) for Win32 and OS X.  
 
 ## Running EAT - Frameworks
 To run 'EAT - Frameworks', do the following:
