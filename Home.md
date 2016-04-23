@@ -1,3 +1,4 @@
 Welcome to the EAT-Suite wiki!
 
-This is a placeholder as I start to write up docs to go with the EAT - Tools
+**Release notes:** https://github.com/roaminggamer/EAT-Frameworks/tree/master/latest%20binaries
+
