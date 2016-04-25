@@ -15,7 +15,7 @@ This module is designed to make it easier for you to show 'AdMob Banner' ads spe
 
 
 # Module Quick Reference
-`mod.addID( OS, appID [, adType[, bannerPosition] ] ) `
+`mod_admob.addID( OS, appID [, adType[, bannerPosition] ] ) `
 
 Register an _appID_ for the specified _OS_ (android, ios).  Optionally specify an _adType _(only "banner" for now) and a _bannerPosition_ ("bottom" or "top").  
 
