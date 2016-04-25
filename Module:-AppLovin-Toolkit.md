@@ -1,5 +1,3 @@
-If you're seeing this message, it means I'm editing this page RIGHT NOW! :)
-
 # About
 The AppLovin plugin is already VERY easy to use, but this module adds a few extra ease-of-use features:
  * Easy debug output (enable/disable detailed logging in one place).
