@@ -1,5 +1,3 @@
-If you're seeing this message, it means I'm editing this page RIGHT NOW! :)
-
 # About
 This module is designed to make it easier for you to show 'AdMob Banner' ads specifically (Interstitials are WIP).  It provides these features:
  * Register IDs in one place.
