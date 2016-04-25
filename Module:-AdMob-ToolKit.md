@@ -15,10 +15,18 @@ This module is designed to make it easier for you to show 'AdMob Banner' ads spe
 
 
 # Module Quick Reference
-* mod.addID( OS, appID [, adType[, bannerPosition] ] ) - Register an _appID_ for the specified _OS_ (android, ios).  Optionally specify an _adType _(only "banner" for now) and a _bannerPosition_ ("bottom" or "top").  
-* mod_admob.setOption( optionName, value ) - Set one of the AdMob boolean options ( tagForChildDirectedTreatment or is_designed_for_families)
-* mod_admob.getOption( optionName ) - Get the current value of an AdMob option.
-* mod_admob.init( [ listenter [ , adType ] ] ) - Initialize AdMob (you only do this once).  Optionally pass in a reference to a _listener_.  Also optionally specify an _adType _(only "banner").
+`mod.addID( OS, appID [, adType[, bannerPosition] ] ) `
+Register an _appID_ for the specified _OS_ (android, ios).  Optionally specify an _adType _(only "banner" for now) and a _bannerPosition_ ("bottom" or "top").  
+
+`mod_admob.setOption( optionName, value )`
+Set one of the AdMob boolean options ( tagForChildDirectedTreatment or is_designed_for_families)
+
+`mod_admob.getOption( optionName )`
+Get the current value of an AdMob option.
+
+`mod_admob.init( [ listenter [ , adType ] ] )` 
+Initialize AdMob (you only do this once).  Optionally pass in a reference to a _listener_.  Also optionally specify an _adType _(only "banner").
+
 * mod_admob.loadInterstitial( ) - Not working right now.
 * mod_admob.show( [ adType [ , retries ] ] ) - Show an ad. Just call with no arguments for now.
 * mod_admob.hide( ) - Hide the current AdMob banner ad.
